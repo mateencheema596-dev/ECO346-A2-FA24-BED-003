@@ -25,7 +25,7 @@ Code: `code/prep.py`, `code/solve.py` (Python). Figures: `figures/\*.svg`
 |Luxembourg|55|84|53|
 |Pakistan|116|117|128|
 
-!\[Figure 1: World ranks under I1, I2 and I3](figures/fig1\_slopegraph.svg)
+![Figure 1: World ranks under I1, I2 and I3](https://raw.githubusercontent.com/mateencheema596-dev/ECO346-A2-FA24-BED-003/main/figures/fig1_slopegraph.svg)
 
 **Written analysis:**
 
