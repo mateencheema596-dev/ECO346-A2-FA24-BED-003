@@ -39,9 +39,9 @@ Changing the formula from arithmetic to geometric mean moved the rankings more t
 
 ## 2\. How the indicators move together
 
-!\[Figure 2a: Spearman correlation heatmap](figures/fig2a\_heatmap.svg)
+![Figure 2a: Spearman correlation heatmap](https://raw.githubusercontent.com/mateencheema596-dev/ECO346-A2-FA24-BED-003/main/figures/fig2a_heatmap.svg)
 
-!\[Figure 2b: Profiles of the six countries](figures/fig2b\_profiles.svg)
+![Figure 2b: Profiles of the six countries](https://raw.githubusercontent.com/mateencheema596-dev/ECO346-A2-FA24-BED-003/main/figures/fig2b_profiles.svg)
 
 **Written analysis:**
 
@@ -49,7 +49,7 @@ Women's labour force participation is the least correlated indicator with the ot
 
 ## 3\. One country, four views: Tunisia
 
-!\[Figure 3: Four views of Tunisia's GDP per capita](figures/fig3\_four\_views.svg)
+![Figure 3: Four views of Tunisia's GDP per capita](https://raw.githubusercontent.com/mateencheema596-dev/ECO346-A2-FA24-BED-003/main/figures/fig3_four_views.svg)
 
 **Written analysis:**
 
@@ -61,11 +61,11 @@ The logarithmic scale gives a truer picture of Tunisia's economic growth. A line
 
 ## 4\. Our countries among the world's trajectories
 
-!\[Figure 4a: GDP per capita, 141 countries](figures/fig4a\_spaghetti.svg)
+![Figure 4a: GDP per capita, 141 countries](https://raw.githubusercontent.com/mateencheema596-dev/ECO346-A2-FA24-BED-003/main/figures/fig4a_spaghetti.svg)
 
-!\[Figure 4b: Event time around the doubling year](figures/fig4b\_event\_time.svg)
+![Figure 4b: Event time around the doubling year](https://raw.githubusercontent.com/mateencheema596-dev/ECO346-A2-FA24-BED-003/main/figures/fig4b_event_time.svg)
 
-!\[Figure 4c: Sigma convergence](figures/fig4c\_sigma.svg)
+![Figure 4c: Sigma convergence](https://raw.githubusercontent.com/mateencheema596-dev/ECO346-A2-FA24-BED-003/main/figures/fig4c_sigma.svg)
 
 **Written analysis:**
 
